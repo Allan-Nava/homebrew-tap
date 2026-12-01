@@ -74,7 +74,7 @@ brew uninstall --cask abrsim
 brew uninstall --cask checkfleet
 brew uninstall --cask galera-doctor
 brew uninstall --cask ladder-bench
-brew uninstall --cask pqprobe
+brew uninstall --cask --zap pqprobe  # also removes app caches/preferences
 brew uninstall --cask robotsmith
 brew uninstall --cask segcheck
 brew uninstall --cask --zap checkfleet-desktop  # also removes app caches/preferences
