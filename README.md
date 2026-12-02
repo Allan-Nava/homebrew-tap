@@ -38,7 +38,7 @@ Homebrew 6+ may ask you to *trust* a third-party tap on first install
 | `ladder-bench` | [ladder-bench](https://allan-nava.github.io/ladder-bench/) CLI — Measure your ABR encoding ladder instead of inheriting it (needs `ffmpeg`) | macOS `amd64`/`arm64`, Linux `amd64`/`arm64` |
 | `pqprobe` | [pqprobe](https://allan-nava.github.io/pqprobe/) CLI — Which classes of TLS client can still handshake with this endpoint | macOS `arm64`/`amd64`, Linux `arm64`/`amd64` |
 | `robotsmith` | [robotsmith](https://github.com/Allan-Nava/robotsmith) CLI — Verifies a robots.txt and advises how to write it from your real traffic | macOS `arm64`/`amd64`, Linux `arm64`/`amd64` |
-| `segcheck` | [segcheck](https://github.com/Allan-Nava/segcheck) CLI — Check what HLS/DASH segments really contain, not just what the manifest says | macOS `amd64`/`arm64`, Linux `amd64`/`arm64` |
+| `segcheck` | [segcheck](https://github.com/Allan-Nava/segcheck) CLI — Check what HLS/DASH segments really contain, not just what the manifest says | macOS `arm64`/`amd64`, Linux `arm64`/`amd64` |
 | `checkfleet-desktop` | [checkfleet Desktop](https://github.com/Allan-Nava/checkfleet) — Desktop app to run the checkfleet infrastructure checks | macOS only |
 <!-- END generated: table -->
 
@@ -76,7 +76,7 @@ brew uninstall --cask galera-doctor
 brew uninstall --cask ladder-bench
 brew uninstall --cask --zap pqprobe  # also removes app caches/preferences
 brew uninstall --cask robotsmith
-brew uninstall --cask segcheck
+brew uninstall --cask --zap segcheck  # also removes app caches/preferences
 brew uninstall --cask --zap checkfleet-desktop  # also removes app caches/preferences
 ```
 <!-- END generated: uninstall -->
